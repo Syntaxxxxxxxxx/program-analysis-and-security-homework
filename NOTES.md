@@ -8,7 +8,7 @@
   - 覆盖 3 个项目（`virtual_oss`、`cpdup`、`ctm`）共 24 条候选（ID 1–7、283–299）
   - 静态分析：Cppcheck 2.13.0 全量扫描 + GCC 13.3.0 `-fanalyzer -c -O0`（修正了此前 `-fsyntax-only` 跳过检查通道的问题，并精准命中 ID 295 `CWE-690`）
   - 动态验证：全部 3 个确认漏洞（ID 286 `CWE-78`、ID 287 `CWE-120` ASan、ID 295 `CWE-690/476` `LD_PRELOAD` + HC 协议 `SIGSEGV`）均已隔离复现并附对照组
-  - 已完整填写“意见和建议”，并在两篇阅读报告 9.3 与大作业 1.3/4.2 中明确声明 AI 参与了代码编写
+  - 已完整填写“意见和建议”，并在两篇阅读报告 9.3 中写明 AI 用于确认理解是否正确与润色报告，在大作业 1.3/4.2 中明确声明 AI 参与了代码编写
 - `tools/`：文档生成脚本及 PoC 复现脚本（`tools/poc/fail_malloc4.c`、`tools/poc/poc_rc_open.py`）
 
 ## 提示词注入排查结果

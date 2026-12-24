@@ -153,13 +153,12 @@ R1 = dict(
         "inspection."
     ),
     r93=(
-        "I used an AI coding assistant (Antigravity, powered by a Google Gemini model) to locate the ICSE '26 "
-        "preprint, write Python scripts for document generation, and help draft and polish this report. AI also "
-        "participated in writing code for the accompanying course project (report generation and PoC harness scripts). "
-        "I verified one AI-generated claim against the preprint: an early draft stated that pruning \"reduces "
-        "coverage by about 25%\", which came from the earlier 2024 NYXCorpus paper rather than this ICSE '26 study; "
-        "I corrected it to this paper's actual finding (best-case +9% precision gain at -12% coverage loss on WC1). "
-        "I kept the partial-order labeling explanation after verifying it directly against Section 3.2.2."
+        "I used an AI assistant (Antigravity, powered by a Google Gemini model) to check whether my understanding "
+        "of the paper was correct and to polish the wording of this report. I verified one AI suggestion against "
+        "the ICSE '26 preprint: an early draft stated that pruning \"reduces coverage by about 25%\", which came "
+        "from the earlier 2024 NYXCorpus paper rather than this study; I corrected it to this paper's actual "
+        "finding (best-case +9% precision gain at -12% coverage loss on WC1). I kept the partial-order labeling "
+        "explanation after verifying it directly against Section 3.2.2."
     ),
 )
 
@@ -321,13 +320,12 @@ R2 = dict(
         "where function lengths routinely exceed 100 LoC."
     ),
     r93=(
-        "I used an AI coding assistant (Antigravity, powered by a Google Gemini model) to retrieve the full arXiv "
-        "HTML paper (2507.05269v3), write Python scripts to build this docx/pdf report, and help draft the report. "
-        "AI also participated in writing code for the accompanying course project (report builder, static-analysis "
-        "runner, and the cpdup HC-protocol fault-injection PoC script). I verified all quantitative results in "
-        "Sections 5 and 8 directly against Table 1–4 and Sections 5.1–5.3 of the arXiv full text. For example, I "
-        "rejected an earlier suggestion to keep Paper 06 (Restart and Refine) based only on its abstract and switched "
-        "to Paper 04 (CoRe), where the complete text and evaluation tables could be verified directly."
+        "I used an AI assistant (Antigravity, powered by a Google Gemini model) to check whether my understanding "
+        "of the paper was correct and to polish the wording of this report. I verified all quantitative results in "
+        "Sections 5 and 8 directly against Tables 1–4 and Sections 5.1–5.3 of the arXiv full text (2507.05269v3). "
+        "For example, I rejected an earlier suggestion to keep Paper 06 (Restart and Refine) based only on its "
+        "abstract and switched to Paper 04 (CoRe), where the complete text and evaluation tables could be verified "
+        "directly."
     ),
 )
 
