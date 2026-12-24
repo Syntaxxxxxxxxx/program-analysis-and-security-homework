@@ -1,0 +1,3 @@
+1. 【Validating Real Vulnerabilities with Static Analysis Tools and LLMs/Agents.pdf】: 课程设计描述，请仔细阅读这个文件，了解课程设计需求。
+2. 【2026年秋《程序分析与安全》课程设计报告-班级-学号-姓名】：课程报告模版，请按照这个文件的模版撰写并提交。
+3. 【Candidates.xlsx】: 初始检查结果，供学生选择开源软件项目及案例
